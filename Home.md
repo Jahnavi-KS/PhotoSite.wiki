@@ -32,6 +32,8 @@ https://github.com/Jahnavi-KS/PhotoSite/wiki/Creating-docker-locally
 The YouTube URL for this is 
 https://youtu.be/xq9_GnFYl60
 
+
+
 **LINK that shows the creation of the EC2 configured instance**
 
 
@@ -40,6 +42,8 @@ The YouTube URL for this is: I have created two videos one till the EC2 instance
 https://youtu.be/MQEq1Mjaay0
 
 https://youtu.be/EtkqyvdMVik
+
+
 
 
 Hosting photos on S3 bucket link: 
