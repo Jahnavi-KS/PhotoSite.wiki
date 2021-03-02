@@ -10,7 +10,11 @@ https://youtu.be/xq9_GnFYl60
 ****Screenshots of Photosite Application EC2:********** 
 
 
-**YouTube link for that**
+YouTube link for that: I have created two videos for this 
+
+Part 1: https://youtu.be/MQEq1Mjaay0
+
+Part 2: https://youtu.be/EtkqyvdMVik
 
 
 
