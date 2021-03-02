@@ -20,7 +20,8 @@ Following URLs are created:
 The below link is displaying the screenshots of the output of the application
 https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
 
-****The YouTube URL for this is ****
+The YouTube URL for this is 
+https://youtu.be/RXTtnOD30cY
 
 
 
