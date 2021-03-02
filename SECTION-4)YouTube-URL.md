@@ -5,6 +5,7 @@ Youtube video covers all the below points
 
 
 2) show setup of EC2 instance with PhotoSite files on S3 
+
   https://github.com/Jahnavi-KS/PhotoSite/wiki/Hosting-Photos-on-S3
 
   YouTube Link:
