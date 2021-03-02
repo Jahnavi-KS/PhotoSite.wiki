@@ -20,6 +20,8 @@ Part 2: https://youtu.be/EtkqyvdMVik
 
 
 
-**Showing the usage inside the Amazon AWS console:***
+Showing the usage inside the Amazon AWS console:
+
+https://github.com/Jahnavi-KS/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
 
 
