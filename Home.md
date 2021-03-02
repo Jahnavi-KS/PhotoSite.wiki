@@ -38,6 +38,7 @@ https://github.com/Jahnavi-KS/PhotoSite/wiki/Creating-docker-locally
 
 
 Hosting photos on S3 bucket link: 
+https://github.com/Jahnavi-KS/PhotoSite/wiki/Hosting-Photos-on-S3
 
 
 
