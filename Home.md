@@ -25,10 +25,15 @@ https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
 
 
 Link for creating Docker locally:
-
+https://github.com/Jahnavi-KS/PhotoSite/wiki/Creating-docker-locally
 
 
 ****The YouTube URL for this is ****
+
+
+
+
+
 
 
 
