@@ -1,3 +1,9 @@
+YouTube link : 
+
+Part 1: https://youtu.be/MQEq1Mjaay0
+
+Part 2: https://youtu.be/EtkqyvdMVik
+
 
  Login to the aws console and select EC2 from the services. Click on launch instance.
 
