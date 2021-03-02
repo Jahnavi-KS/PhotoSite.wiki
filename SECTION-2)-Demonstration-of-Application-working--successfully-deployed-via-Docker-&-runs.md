@@ -7,7 +7,8 @@ YouTube Link for that :
 https://youtu.be/xq9_GnFYl60
 
 
-****Screenshots of Photosite Application EC2:********** 
+Screenshots of Photosite Application EC2:
+https://github.com/Jahnavi-KS/PhotoSite/wiki/EC2-Instance-Creation 
 
 
 YouTube link for that: I have created two videos for this 
