@@ -29,8 +29,8 @@ Link for creating Docker locally:
 https://github.com/Jahnavi-KS/PhotoSite/wiki/Creating-docker-locally
 
 
-****The YouTube URL for this is ****
-
+The YouTube URL for this is 
+https://youtu.be/xq9_GnFYl60
 
 **LINK that shows the creation of the EC2 configured instance**
 
