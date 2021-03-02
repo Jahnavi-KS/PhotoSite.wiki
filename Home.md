@@ -17,7 +17,14 @@ Following URLs are created:
 1. localhost:3000/user/index - This page displays all the users
 2. localhost:3000/photo/id  - This page navigates and displays the photos of the selected user and along with the comments
 
+The below link is displaying the screenshots of the output of the application
 https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
+
+****The YouTube URL for this is ****
+
+
+
+
 
 
 
