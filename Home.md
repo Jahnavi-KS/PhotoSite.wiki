@@ -15,7 +15,9 @@ Firstly,in the RubyMineIDE I have created 3 models they are, User, Photo and Com
 Following URLs are created:
 
 1. localhost:3000/user/index - This page displays all the users
-2. localhost:3000/user/photo/id  - This page navigates and displays the photos of the selected user and along with the comments
+2. localhost:3000/photo/id  - This page navigates and displays the photos of the selected user and along with the comments
+
+https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
 
 
 
