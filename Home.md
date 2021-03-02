@@ -34,7 +34,8 @@ https://youtu.be/xq9_GnFYl60
 
 
 
-**LINK that shows the creation of the EC2 configured instance**
+LINK that shows the creation of the EC2 configured instance:
+https://github.com/Jahnavi-KS/PhotoSite/wiki/EC2-Instance-Creation
 
 
 The YouTube URL for this is: I have created two videos one till the EC2 instance creation and the next till I host the IPv4 address of the instance on the browser.
