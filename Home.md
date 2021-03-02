@@ -38,6 +38,7 @@ https://youtu.be/xq9_GnFYl60
 The YouTube URL for this is: I have created two videos one till the EC2 instance creation and the next till I host the IPv4 address of the instance on the browser.
 
 https://youtu.be/MQEq1Mjaay0
+
 https://youtu.be/EtkqyvdMVik
 
 
