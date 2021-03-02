@@ -42,6 +42,7 @@ Ruby on Rails application running from docker container
 ![](https://github.com/Jahnavi-KS/PhotoSite/blob/master/Creating%20Docker%20locally/12.PNG)
 
 ![](https://github.com/Jahnavi-KS/PhotoSite/blob/master/Creating%20Docker%20locally/13.PNG)
+![](https://github.com/Jahnavi-KS/PhotoSite/blob/master/Creating%20Docker%20locally/14.PNG)
 
 
 
