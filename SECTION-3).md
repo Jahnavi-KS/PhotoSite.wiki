@@ -1,1 +1,1 @@
-I have implemented everything and everything is running successfully .But when I copy the IPv4 address of the EC2 instance and paste it in the  browser adding the photo-site URL, my two pages can't be reached. This is the only problem I have. 
+Project is running successfully.
